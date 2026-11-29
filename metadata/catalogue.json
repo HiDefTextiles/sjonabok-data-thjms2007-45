@@ -27,6 +27,13 @@
     {
       "citation_as_listed": "Sjá möppu: Fylgiskjöl Aðfangabókar. Þar er að finna, auk ofanskrifaðs bréfs frá gefanda, minningargrein um Guðrúnu Eiríksdóttur.",
       "source_url": "https://sarpur.is/is/collection/item/326745/"
+    },
+    {
+      "title": "Íslensk sjónabók",
+      "url": "https://archive.org/details/islensksjonabok0000unse",
+      "year": 2009,
+      "role": "modern chart edition and upstream transcription source",
+      "scope": "Modern edition of this manuscript’s historical charts. Its accompanying EPS figures are the immediate source of the upstream TXT grids. See books/charts.csv for existing plate and upstream grid identifiers."
     }
   ],
   "linked_records": [
